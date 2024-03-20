@@ -1,4 +1,4 @@
-### Table of Contents
+# Table of Contents
 
   - [week1 - Introduction to Machine Learning](#week1---introduction-to-machine-learning)
   - [week2 - Regeression with multiple input variables](#week2---regeression-with-multiple-input-variables)
