@@ -1,4 +1,4 @@
-### Table of Contents
+# Table of Contents
 
   - [week1 - Neural Networks](#week1---neural-networks)
   - [week2 - Neural Network training](#week2---neural-network-training)
