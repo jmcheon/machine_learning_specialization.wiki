@@ -1,4 +1,4 @@
-### Table of Contents
+# Table of Contents
 
   - [week1 - Unsupervised learning](#week1---unsupervised-learning)
   - [week2 - Recommender systems](#week2---recommender-systems)
